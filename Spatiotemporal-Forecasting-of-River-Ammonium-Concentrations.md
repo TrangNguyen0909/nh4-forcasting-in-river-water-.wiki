@@ -45,7 +45,43 @@ Ammonium (NH₄⁺) is an important indicator of water quality because elevated 
 <h1>1. Project Overview</h1>
 
 <p><strong>Spatiotemporal Forecasting of River Ammonium Concentrations</strong> is an end-to-end statistical and machine-learning framework for analyzing and forecasting ammonium (NH4) concentrations in river water using historical environmental monitoring data.</p>
-<p>The project addresses a practical problem in environmental data science: water-quality observations are rarely collected as a perfectly regular time series. Monitoring stations may have different sampling frequencies, irregular observation dates, missing values, extreme measurements, and substantial seasonal variation.</p><p>Instead of treating forecasting as a single machine-learning task, this project implements a complete analytical pipeline:</p><pre><code class="language-text">Raw Monitoring Data
+
+<p>The project addresses a practical problem in environmental data science: water-quality observations are rarely collected as a perfectly regular time series. Monitoring stations may have different sampling frequencies, irregular observation dates, missing values, extreme measurements, and substantial seasonal variation.</p>
+
+<p>Instead of treating forecasting as a single machine-learning task, this project implements a complete analytical pipeline:</p>
+
+<ul>
+<li>Data acquisition and preparation</li>
+<li>Data quality assessment and preprocessing</li>
+<li>Exploratory analysis of water-quality variables</li>
+<li>Temporal and spatial pattern analysis</li>
+<li>Feature engineering</li>
+<li>Statistical baseline modeling</li>
+<li>Supervised machine-learning modeling</li>
+<li>Model evaluation and comparison</li>
+<li>Ammonium concentration forecasting</li>
+<li>Interpretation of model behavior and environmental patterns</li>
+</ul>
+
+<h2>Data Source and Acknowledgements</h2>
+
+<p>The water-quality monitoring data used in this project were obtained from public Ukrainian government data sources:</p>
+
+<ul>
+<li>
+<strong>State Water Resources Agency of Ukraine</strong><br>
+<a href="https://www.davr.gov.ua/">https://www.davr.gov.ua/</a>
+</li>
+<li>
+<strong>Unified State Open Data Web Portal of Ukraine</strong><br>
+<a href="https://data.gov.ua/">https://data.gov.ua/</a>
+</li>
+</ul>
+
+<p>I would like to thank the <strong>State Water Resources Agency of Ukraine</strong> for collecting and maintaining the environmental monitoring data used in this project, and the <strong>Unified State Open Data Web Portal of Ukraine</strong> for providing public access to government datasets.</p>
+
+<p>The dataset is used for <strong>research, analytical, and educational purposes</strong>. The original data sources should be consulted for the authoritative and most up-to-date versions of the monitoring data.</p>
+<pre><code class="language-text">Raw Monitoring Data
         │
         ▼
 Data Validation &amp; Quality Control
